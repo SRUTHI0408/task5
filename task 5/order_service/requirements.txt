@@ -1,0 +1,3 @@
+flask
+mqsql-connector-python
+requests
